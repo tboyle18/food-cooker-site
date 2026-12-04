@@ -1,0 +1,9 @@
+body{margin:0;background:#b3c7a8;font:17px/1.55 Georgia,"Times New Roman",serif;color:#2a211c}
+main{max-width:640px;margin:40px auto;background:#fbf6ea;border:3px double #c0272d;padding:32px 36px;box-shadow:0 8px 30px #0003}
+h1{font-size:34px;letter-spacing:1px;text-align:center;margin:0}
+.sub{text-align:center;color:#c0272d;letter-spacing:4px;font-size:12px;text-transform:uppercase;margin:6px 0 24px}
+h2{font-size:20px;margin-top:28px}
+a{color:#c0272d}
+nav{text-align:center;margin-top:32px;font-size:14px}
+nav a{margin:0 10px}
+.small{color:#6b5f55;font-size:14px}
